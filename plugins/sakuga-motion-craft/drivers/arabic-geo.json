@@ -1,0 +1,16 @@
+{
+  "id": "arabic-geo",
+  "name": "Arabic Neo-Geometric",
+  "culture": "Arabic Calligraphy & Geometric Art",
+  "vars": {
+    "--sk-card": "#fdfbf7",
+    "--sk-ink": "#14213d",
+    "--sk-soft": "#e0a96d",
+    "--sk-acc": "#2a9d8f",
+    "--sk-r": "12px",
+    "--sk-bw": "3px"
+  },
+  "sfx": ["pon", "kira"],
+  "vfxPreset": ["burst", "shards", "kira", "ring", "ticks"],
+  "preserve": 0.45
+}

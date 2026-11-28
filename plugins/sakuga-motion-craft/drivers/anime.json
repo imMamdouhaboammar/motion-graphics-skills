@@ -1,0 +1,16 @@
+{
+  "id": "anime",
+  "name": "Japanese Sakuga Anime",
+  "culture": "Japanese Manga / Anime",
+  "vars": {
+    "--sk-card": "#ffffff",
+    "--sk-ink": "#1d1a4a",
+    "--sk-soft": "#b8b3ff",
+    "--sk-acc": "#ff5fa8",
+    "--sk-r": "15px",
+    "--sk-bw": "3.2px"
+  },
+  "sfx": ["don", "shu", "kachi", "pon", "zuza", "gogo"],
+  "vfxPreset": ["burst", "puff", "donut", "shards", "slash", "lines", "ticks", "kira"],
+  "preserve": 0.55
+}

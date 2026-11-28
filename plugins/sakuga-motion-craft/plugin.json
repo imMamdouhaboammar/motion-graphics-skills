@@ -1,0 +1,27 @@
+{
+  "name": "sakuga-motion-craft",
+  "displayName": "Sakuga Motion Craft Suite",
+  "version": "0.0.1",
+  "description": "Multi-host plugin (Claude, Antigravity, Codex) for physics-driven UI controls, mascots, and SVG animations across any shape or cultural aesthetic.",
+  "author": {
+    "name": "mamdouhaboammar"
+  },
+  "keywords": [
+    "sakuga",
+    "animation",
+    "physics",
+    "svg",
+    "mascot",
+    "web-components",
+    "vfx"
+  ],
+  "skills": [
+    "sakuga-motion-craft"
+  ],
+  "agents": [
+    "motion-director"
+  ],
+  "rules": [
+    "rules/AGENTS.md"
+  ]
+}

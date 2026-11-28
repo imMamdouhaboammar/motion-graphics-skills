@@ -1,0 +1,12 @@
+{
+  "name": "sakuga-motion-craft-plugin",
+  "version": "0.0.1",
+  "type": "module",
+  "description": "Multi-host plugin (Claude, Antigravity, Codex) for Sakuga Motion Craft",
+  "bin": {
+    "sakuga-craft": "./bin/cli.js"
+  },
+  "scripts": {
+    "test": "bun test tests/plugin.test.js"
+  }
+}

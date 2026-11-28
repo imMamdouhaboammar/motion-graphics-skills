@@ -1,0 +1,12 @@
+{
+  "name": "sakuga-motion-craft",
+  "version": "0.0.1",
+  "description": "Physics-driven UI controls, mascots, and SVG animations across any shape or cultural aesthetic.",
+  "author": {
+    "name": "mamdouhaboammar"
+  },
+  "skills": "./skills/",
+  "agents": "./agents/",
+  "hooks": "./hooks.json",
+  "mcpServers": "./mcp_config.json"
+}

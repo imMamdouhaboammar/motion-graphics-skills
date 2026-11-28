@@ -1,0 +1,16 @@
+{
+  "id": "pop-comic",
+  "name": "Pop-Art Western Comic",
+  "culture": "Halftone / Pop-Art Comic Book",
+  "vars": {
+    "--sk-card": "#fffbe6",
+    "--sk-ink": "#111111",
+    "--sk-soft": "#ffcc00",
+    "--sk-acc": "#ff3b30",
+    "--sk-r": "10px",
+    "--sk-bw": "4px"
+  },
+  "sfx": ["don", "zuza", "pon"],
+  "vfxPreset": ["burst", "puff", "wob", "lines", "shards"],
+  "preserve": 0.65
+}

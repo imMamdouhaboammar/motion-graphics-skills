@@ -1,0 +1,16 @@
+{
+  "sakuga-motion-craft": {
+    "PreToolUse": [
+      {
+        "matcher": "edit_file|write_file|Edit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bun run \"${PLUGIN_ROOT}/hooks/motion-guard.js\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

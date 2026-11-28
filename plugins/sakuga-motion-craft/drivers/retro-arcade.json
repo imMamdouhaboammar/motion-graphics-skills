@@ -1,0 +1,16 @@
+{
+  "id": "retro-arcade",
+  "name": "Retro Pixel Arcade",
+  "culture": "8-bit / 16-bit Arcade CRT",
+  "vars": {
+    "--sk-card": "#0f1021",
+    "--sk-ink": "#00f5d4",
+    "--sk-soft": "#3a0ca3",
+    "--sk-acc": "#ff006e",
+    "--sk-r": "0px",
+    "--sk-bw": "3.5px"
+  },
+  "sfx": ["kachi", "don"],
+  "vfxPreset": ["shards", "lines", "ticks", "burst"],
+  "preserve": 0.2
+}
