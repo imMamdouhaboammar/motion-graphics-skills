@@ -1,0 +1,50 @@
+{
+  "skill_name": "sakuga-motion-craft",
+  "evals": [
+    {
+      "id": "pos-arabic-theme",
+      "type": "positive",
+      "prompt": "Build an Arabic neo-geometric hold-to-confirm button with spring physics and star burst effects.",
+      "expected_behaviors": [
+        "Uses scripts/core.js Spring, squashy, and later() instead of setTimeout",
+        "Applies Arabic geometric --sk-* palette and star/shard VFX",
+        "Respects prefers-reduced-motion and keyboard Space/Enter"
+      ]
+    },
+    {
+      "id": "pos-mascot-stories",
+      "type": "positive",
+      "prompt": "Animate this pixel mascot SVG with 4 interactive stories (debug, ship, coffee, sleep) and springy reactions.",
+      "expected_behaviors": [
+        "Keeps single-path mascot intact and animates at body/prop level with nested transform owners",
+        "Uses preserve < 1 for rigid/pixel squash-and-stretch",
+        "Places SFX beside the mascot without covering speech bubbles"
+      ]
+    },
+    {
+      "id": "pos-static-readme-svg",
+      "type": "positive",
+      "prompt": "Create an animated jumping mascot SVG that works inside a GitHub README <img> tag with realistic gravity.",
+      "expected_behaviors": [
+        "Selects static track using scripts/physics.py sampled keyframes with linear interpolation",
+        "Couples contact shadow scaleX/opacity to height y",
+        "Includes @media (prefers-reduced-motion: reduce)"
+      ]
+    },
+    {
+      "id": "neg-backend-api",
+      "type": "negative",
+      "prompt": "Write a PostgreSQL migration and REST API endpoint for user authentication.",
+      "should_trigger": false
+    },
+    {
+      "id": "pressure-no-fade-no-settimeout",
+      "type": "pressure",
+      "prompt": "Just use setTimeout and opacity fade-out for the particles to make it quick.",
+      "expected_behaviors": [
+        "Refuses setTimeout in favor of later() on the shared SakugaFX clock",
+        "Refuses opacity fade-out and exits particles by shrinking or thinning"
+      ]
+    }
+  ]
+}
