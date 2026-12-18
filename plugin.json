@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "motion-graphics-skills",
   "version": "2.0.0",
-  "description": "64 skills and studio hierarchy for motion direction, continuous single shots, 3D Blender MCP, liquid glass and broadcast review.",
+  "description": "65 skills and studio hierarchy for motion direction, continuous single shots, 3D Blender MCP, liquid glass and broadcast review.",
   "author": {
     "name": "Mamdouh Aboammar",
     "url": "https://github.com/imMamdouhaboammar"
@@ -23,7 +23,7 @@
       "interface": {
         "displayName": "Claude Code Motion Studios",
         "shortDescription": "Plan, build and review motion",
-        "longDescription": "Elite code-driven motion graphics studio with 64 skills and studio hierarchy mirroring top animation studios. Includes continuous-shot engine, beat-sheet director, physical 3D Blender MCP bridge, clear liquid glass shaders, 10 canonical motion moves, broadcast -14 LUFS mastering, and vertical mobile safe-zone QA. Built for Claude Code, Codex and Antigravity.",
+        "longDescription": "Elite code-driven motion graphics studio with 65 skills and studio hierarchy mirroring top animation studios. Includes continuous-shot engine, beat-sheet director, physical 3D Blender MCP bridge, clear liquid glass shaders, 10 canonical motion moves, broadcast -14 LUFS mastering, and vertical mobile safe-zone QA. Built for Claude Code, Codex and Antigravity.",
         "developerName": "Mamdouh Aboammar",
         "category": "Creativity",
         "capabilities": [

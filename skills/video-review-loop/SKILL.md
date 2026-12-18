@@ -373,3 +373,7 @@ For broad film work, return:
 - pass or fail recommendation
 
 `motion-director` owns the final decision and the next production action.
+
+## Further Reading
+
+- [references/bite-delivery-and-boundary-qa.md](references/bite-delivery-and-boundary-qa.md) for bite-by-bite delivery cadence, boundary-frame inspection, and recurring worker defect checks.

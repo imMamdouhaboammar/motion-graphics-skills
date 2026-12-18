@@ -1,8 +1,8 @@
 # Motion Graphics Skills plugin
 
-This is a skills-only plugin for ChatGPT and Codex, built from the canonical `skills/` directory. It preserves all 61 domain specialist skills and adds `motion-studio`, `host-workspace-operator` and `sandbox-python-executor`.
+This is a skills-only plugin for ChatGPT and Codex, built from the canonical `skills/` directory. It preserves all 62 domain specialist skills and adds `motion-studio`, `host-workspace-operator` and `sandbox-python-executor`.
 
-Version **2.0.0** includes 64 top-level skills and 36 nested Video Style Cloner workflow modules. Read the [complete catalog](CATALOG.md) and [engine/runtime requirements](RUNTIMES.md). Nested modules are loaded by their named entry files, not imported as independent plugin skills.
+Version **2.0.0** includes 65 top-level skills and 36 nested Video Style Cloner workflow modules. Read the [complete catalog](CATALOG.md) and [engine/runtime requirements](RUNTIMES.md). Nested modules are loaded by their named entry files, not imported as independent plugin skills.
 
 ## Start here
 

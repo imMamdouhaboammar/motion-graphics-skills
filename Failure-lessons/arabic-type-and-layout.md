@@ -207,3 +207,23 @@ The existing rule holds: never crop a letter that is read. Add this: every singl
 ### Status
 
 Resolved for this film. Recurrence shows the rule is not enforced by any tool at authoring time. The clip audit catches frame crops only after a render exists.
+
+---
+
+## Shaping, diacritics, and display-font glyph failures
+
+### What happened
+
+Across multi-film Arabic production (`four-steps-one-shot`, `four-steps-series`, `jedar-wall`, `four-steps-social`), four recurring Arabic typography defects appeared:
+
+1. Splitting Arabic words into per-letter `<span>` elements (even with `ZWJ`) broke letter shaping on `ال` and `الت`.
+2. Shadda (`ّ`) and diacritics in on-screen copy broke rendering in display fonts (for example `تحدّ` rendered as `تحة` in Graphic School).
+3. Display fonts varied in glyph coverage: Alexandria's final `ي` dropped its dots (`اللي`), Lyon slanted final `ي` lost dots, and `0` in Enab/Graphic School looked like Arabic `٥`.
+4. Literal guillemets `«»` copied from briefs appeared on screen, and `COPY` changes scattered across scene files forced multi-file rewrites.
+
+### Prevention rules
+
+- Never split Arabic words into per-letter spans. Animate whole words, slices, `clip-path` wipes, or `tatweel`.
+- Never write shadda (`ّ`) or diacritics in on-screen Arabic text. Keep diacritics in voiceover scripts only.
+- Specimen every candidate font with the exact script words (including final `ي`, `ك`, `د`, and digits `0-9`) before locking typography.
+- Keep all on-screen strings in a single `COPY` table (without guillemets `«»`) and leave 40% horizontal growth headroom on hero lines.

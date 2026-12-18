@@ -5,14 +5,14 @@
 <h1 align="center">Claude Code Motion Studios</h1>
 
 <p align="center">
-  <strong>64 agent skills & studio hierarchy for motion design, animation, video editing, creative direction and production</strong><br>
+  <strong>65 agent skills & studio hierarchy for motion design, animation, video editing, creative direction and production</strong><br>
   ChatGPT · Claude Code · Codex · HyperFrames · Blender MCP<br>
   <sub>Every frame is code</sub>
 </p>
 
 <p align="center">
   <a href="https://github.com/imMamdouhaboammar/motion-graphics-skills/stargazers"><img src="https://img.shields.io/github/stars/imMamdouhaboammar/motion-graphics-skills?style=flat-square&color=D97557&labelColor=00132F&label=stars" alt="GitHub stars"></a>
-  <img src="https://img.shields.io/badge/skills-64-D97557?style=flat-square&labelColor=00132F" alt="64 agent skills">
+  <img src="https://img.shields.io/badge/skills-65-D97557?style=flat-square&labelColor=00132F" alt="65 agent skills">
   <img src="https://img.shields.io/badge/studio_hierarchy-3_tiers-58B6FF?style=flat-square&labelColor=00132F" alt="Studio Hierarchy">
   <img src="https://img.shields.io/badge/director_gates-5_gates-58B6FF?style=flat-square&labelColor=00132F" alt="5 Director Gates">
   <img src="https://img.shields.io/badge/Claude_Code_%2B_Codex-supported-58B6FF?style=flat-square&labelColor=00132F" alt="Claude Code and Codex">
@@ -249,7 +249,7 @@ See the [engine and runtime matrix](docs/plugin/RUNTIMES.md) for prerequisites, 
 
 ## The skills
 
-64 installed skill folders are available in [`skills/`](skills/). The table below highlights 33 motion-production skills; the remaining folders cover supporting workflows and design, audio and runtime tooling. Start with `motion-studio` for studio coordination or `motion-director` for creative direction.
+65 installed skill folders are available in [`skills/`](skills/). The table below highlights 33 motion-production skills; the remaining folders cover supporting workflows and design, audio and runtime tooling. Start with `motion-studio` for studio coordination or `motion-director` for creative direction.
 
 | Stage | Skill | What you get | Say this |
 |---|---|---|---|
