@@ -38,3 +38,4 @@ ffmpeg -i input.mp4 -af loudnorm=I=-14:TP=-1.25:LRA=7 -c:v copy -c:a aac -b:a 19
 ## Further Reading
 
 - [references/stem-organization.md](references/stem-organization.md) for multi-track audio routing.
+- [references/envelope-alignment-and-vo-swap.md](references/envelope-alignment-and-vo-swap.md) for RMS envelope alignment, music cue timing, and non-destructive VO swaps.

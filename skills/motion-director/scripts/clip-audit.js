@@ -17,11 +17,12 @@ const args = process.argv.slice(2);
 const url = args.find(a => !a.startsWith('--') && !/^[\d.]+$/.test(a));
 const opt = (k, d) => { const i = args.indexOf('--' + k); return i >= 0 ? +args[i + 1] : d; };
 const STEP = opt('step', 0.1), MIN = opt('min', 0.5), TOL = opt('tol', 3), SAFE = opt('safe', 0);
-if (!url) { console.error('usage: node clip-audit.js <url> [--step 0.1] [--min 0.5] [--from s] [--to s] [--tol px] [--safe px]'); process.exit(2); }
+const WIDTH = opt('width', 1080), HEIGHT = opt('height', 1920);
+if (!url) { console.error('usage: node clip-audit.js <url> [--width 1080] [--height 1920] [--step 0.1] [--min 0.5] [--from s] [--to s] [--tol px] [--safe px]'); process.exit(2); }
 
 (async () => {
   const b = await chromium.launch();
-  const p = await b.newPage({ viewport: { width: 1080, height: 1920 } });
+  const p = await b.newPage({ viewport: { width: WIDTH, height: HEIGHT } });
   const errs = []; p.on('pageerror', e => errs.push(e.message));
   await p.goto(url);
   await p.evaluate(() => window.__ready);

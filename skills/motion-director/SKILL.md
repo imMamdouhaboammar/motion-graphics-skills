@@ -498,4 +498,4 @@ A rendered final video must pass `video-review-loop` before signoff. Still-frame
 - Do not add 3D when 2D communicates the idea better.
 - Do not call a film finished after code passes. The rendered film is the product.
 
-For deeper craft study and authoritative runtime references, see references/sources.md.
+For deeper craft study and authoritative runtime references, see `references/sources.md` and `references/arabic-kinetic-craft.md`.

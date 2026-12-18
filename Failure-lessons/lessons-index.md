@@ -53,6 +53,10 @@ Search this table before debugging. If your problem matches a failure class, sta
 | Chat attachments missing from the container | Supplied files assumed present | Locate every supplied file on disk before planning; ask for a route if missing | Intake | Resolved as practice | [assets-and-media](assets-and-media.md#files-attached-in-chat-were-not-in-the-container) |
 | ASR invented a phrase over the final silence | Recognizer output past the script treated as speech | Align cues to the script's word list; drop words past the last scripted word | Captions, timing | Resolved | [assets-and-media](assets-and-media.md#extension-a-hallucinated-phrase-over-the-final-silence) |
 | "Exactly like" reference, different image layer | Image source type not agreed before build | Classify the reference's image layer and agree the route with the owner first | Direction, assets | Unresolved (owner decision) | [assets-and-media](assets-and-media.md#a-reference-built-on-generated-imagery-matched-with-vector-illustration) |
+| Grid tabs and strip cards cut at the 4:5 edge | Layout filled the width with no margin budget; audit run after review | Margin budget before layout, clip audit --safe 48 before first delivery | Layout | Resolved | [composition-and-transitions](composition-and-transitions.md#layout-leaned-on-the-frame-edge-in-a-native-45-film) |
+| Hidden layers still on screen (Jedar) | Parent visibility does not hide explicitly visible children | Hide containers with display:none | Composition | Resolved | [jedar LESSONS](../Projects/jedar-wall/LESSONS.md) |
+| Falling props crossed headlines (Jedar) | Motion path ignored the type zone | Falls start below the type zone or rise from the ground | Composition | Resolved | [jedar LESSONS](../Projects/jedar-wall/LESSONS.md) |
+| Dotless ي, broken shadda, 0 read as ٥ (Jedar) | Font glyph coverage assumed | Specimen every font with the real script words before use | Type | Resolved | [jedar LESSONS](../Projects/jedar-wall/LESSONS.md) |
 
 ## Rules we now enforce
 
@@ -74,3 +78,5 @@ Search this table before debugging. If your problem matches a failure class, sta
 16. **Nothing is in the film before its cue.** An element waiting to enter is hidden and outside its frame or mask by more than its full bounds, and no tween may apply its start state before its start time.
 17. **Supplied media is located before planning.** Every file the owner says they supplied is found on disk first. Missing means stop and ask, never approximate.
 18. **After a rejected or interrupted write, read the real state.** Tool status is not repository state.
+19. **Specimen fonts with the real words.** Render every script line in the chosen faces before animating; check dots, shadda, kashida and digits.
+20. **Deliver in finished bites.** About 10 s fully finished and reviewed frame by frame, then wait for approval before the next.

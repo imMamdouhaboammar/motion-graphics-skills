@@ -1,6 +1,6 @@
 # Skills and engine catalog
 
-This release contains **64 top-level skills**: 61 domain specialists and three host helpers. Video Style Cloner also bundles **36 named workflow modules** under its own `skills/` directory. Those modules include production styles, HyperFrames guidance, media utilities and review doctrine. They are supporting entry points, not 36 additional independently imported plugin skills.
+This release contains **65 top-level skills**: 62 domain specialists and three host helpers. Video Style Cloner also bundles **36 named workflow modules** under its own `skills/` directory. Those modules include production styles, HyperFrames guidance, media utilities and review doctrine. They are supporting entry points, not 36 additional independently imported plugin skills.
 
 Generated from the canonical folders for plugin 2.0.0. The linked source instructions define each workflow. Read only the specialist needed for the current job.
 
@@ -59,6 +59,7 @@ Generated from the canonical folders for plugin 2.0.0. The linked source instruc
 | [reel-export](../../skills/reel-export/SKILL.md) | Turn any horizontal or square motion video into a 1080 x 1920 Instagram Reel or TikTok that uploads cleanly. Headline and logos inside the safe zon... |
 | [remove-background](../../skills/remove-background/SKILL.md) | Remove an image background with the Pilio developer API. Use when the user wants transparent-background cutouts, portrait or product background rem... |
 | [safe-zone-qa](../../skills/safe-zone-qa/SKILL.md) | Verify vertical safe areas, aspect ratio conversions, and button clearance for mobile video platforms. Use when designing videos for Instagram Reel... |
+| [sakuga-motion-craft](../../skills/sakuga-motion-craft/SKILL.md) | Build high-craft, physics-driven interactive UI controls, mascots, and SVG animations across any visual shape or cultural style using spring physics... |
 | [sandbox-python-executor](../../skills/sandbox-python-executor/SKILL.md) | Use when a ChatGPT/Codex Plugin workflow needs deterministic computation, file processing, repository checks, package inspection, or other work tha... |
 | [sfx-picker](../../skills/sfx-picker/SKILL.md) | Pick and assign sound effects from the Cozer SFX library to motion graphics compositions, animation keyframes, and UI interactions. Reads the full ... |
 | [speaker-cutout](../../skills/speaker-cutout/SKILL.md) | Isolate a talking-head presenter for backdrop replacement, picture-in-picture layouts, and depth-stacked motion graphics. Plans full and PiP geomet... |

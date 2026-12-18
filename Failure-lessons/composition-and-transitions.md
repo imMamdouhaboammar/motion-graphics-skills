@@ -280,3 +280,51 @@ This is the same class as [words waiting under a mask](arabic-type-and-layout.md
 ### Status
 
 Resolved for this film. The audit catches a parked element only when it carries text; a parked shape without text is not measured.
+
+---
+
+## Layout leaned on the frame edge in a native 4:5 film
+
+### What happened
+
+In `four-steps-archive` v1 the sorted contact sheet sat from x = 60 to 1020 and its day tabs «اليوم ١/٢/٣» were placed to its left, 22 px outside the frame. Neighbouring request cards on a camera strip also showed their edges at the sides. The user found the cut from one frame of v1.
+
+### Observable symptom
+
+Something looks cut on the left of the grid shot; partial cards at the frame edges.
+
+### Impact
+
+A delivered draft with a visible crop, and the user's standing rule restated: 4:5 must be native, with padding and margins planned from the start.
+
+### Incorrect assumption
+
+That a layout that fills the width is a layout with margins, and that the edge audit can wait until review.
+
+### Root cause
+
+**Confirmed** from the code: grid origin at x = 60 with tab x = GX - 164 (negative), strip spacing 700 px for 520 px cards in a 1080 px frame.
+
+### Fix
+
+Margin budget first: 66 px each side. Grid cells 52 px (15 x 10), tabs 140 px wide at x = 66, bracket inside the right margin. Strip spacing 900 px so a card is fully in or fully out. The answered row scaled to 0.52 at 620 px spacing.
+
+### Verification
+
+`tools/clip-audit.js --step 0.1 --min 0.3 --safe 48` on v1: `CUT 17.60-20.20s "اليوم" cut by frame: left 22px` plus two near-edge warnings. On v2: `PASS`. A frame-every-second contact sheet with a border per tile was checked for non-text shapes.
+
+### Prevention rule
+
+Write the margin budget for the delivery ratio before placing anything, and run the clip audit with `--safe 48` before the first delivery.
+
+### Reusable lesson
+
+The audit measures text only. Shapes without text still need the bordered contact sheet.
+
+### Related code
+
+`projects/four-steps-archive/film.js` (scenes 2 to 5 and 9), `projects/four-steps-archive/tools/clip-audit.js`.
+
+### Status
+
+Resolved for this film.

@@ -51,3 +51,4 @@ python3 tools/scripts/safe-zone-verify.py renders/final.mp4
 ## Further Reading
 
 - [references/platform-metrics.md](references/platform-metrics.md) for detailed platform UI specifications.
+- [references/margin-budget-and-clip-audit.md](references/margin-budget-and-clip-audit.md) for 4:5 and 9:16 margin budgets and automated `clip-audit.js` verification.
