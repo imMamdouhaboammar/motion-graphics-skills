@@ -1,0 +1,7 @@
+const test=require('node:test'), a=require('node:assert/strict'), c=require('./core.cjs');
+const base={name:'Demo',duration:12,fps:30,width:1080,height:1920,scenes:[{name:'Intro',start:0,end:4,code:'const x = 1'},{name:'Main',start:4,end:12}]};
+test('manifest rejects overlap, nonfinite values and bad endpoints',()=>{for(const m of [{...base,scenes:[{name:'A',start:0,end:5},{name:'B',start:4,end:12}]},{...base,duration:Infinity},{...base,scenes:[{name:'A',start:0,end:13}]}])a.throws(()=>c.validate(m));});
+test('scene boundaries and seek deterministic',()=>{const p=c.validate(base);a.equal(c.sceneAt(p,3.999).name,'Intro');a.equal(c.sceneAt(p,4).name,'Main');a.equal(c.sceneAt(p,12).name,'Main');a.deepEqual(c.choreograph(p,5,8),c.choreograph(p,5,8));});
+test('gaps are not implicitly scenes',()=>{const p=c.validate({...base,scenes:[{name:'A',start:2,end:4}]});a.equal(c.sceneAt(p,1),null);a.equal(c.choreograph(p,1,8).length,0)});
+test('targets are scoped to current scene and cursor count',()=>{const p=c.validate(base);for(const x of c.choreograph(p,5,32)){a.equal(x.scene,'Main');a.ok(x.progress>=0 && x.progress<=1);a.ok(['source','preview','timeline','inspector','bin'].includes(x.zone))}a.equal(c.choreograph(p,5,32).length,32)});
+test('real duration mismatch rejected, tolerance handles rounding',()=>{a.doesNotThrow(()=>c.alignDuration(base,12.03));a.throws(()=>c.alignDuration(base,13))});
