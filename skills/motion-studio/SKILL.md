@@ -53,3 +53,7 @@ Before rendering final masters, evaluate the five mandatory director gates:
 - Verify safe zones: `python3 tools/scripts/safe-zone-verify.py`
 - Measure loudness: `python3 tools/scripts/lufs-check.py renders/master.mp4`
 - Run director gate audit: `bash tools/scripts/gate-check.sh`
+
+## Optional: Swarm Preview replay
+
+When the creator asks for a behind-the-scenes or swarm-style presentation, use the existing final render and the actual HyperFrames composition to generate a local choreographed replay. Run `python3 tools/swarm-preview/prepare.py --source <project>/index.html --video <project>/renders/master.mp4 --out <project>/swarm-replay` from the repository root. See `tools/swarm-preview/README.md` for manifest and video-only modes. The replay is read-only: collaborators are explicitly simulated, no live agent work is claimed, and the original composition and video are unchanged. Do not publish source or video without the creator's approval.
